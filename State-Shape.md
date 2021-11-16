@@ -1,16 +1,18 @@
 ## STATE
 
-session
+## session
 * user {}
 > this slice contains user data
 
 ***
 
+## user_watchlists
 * user_watchlists { <watchlist_id>: { watchlist_entries: {} } }
 > this slice contains joins object for all user watchlists
 
 ***
 
+## portfolios
 * portfolios { 
 current_portfolio: { ...{portfolio_entries} },
 <portfolio_id>: { ...{portfolio_entries} },
@@ -22,5 +24,6 @@ current_portfolio: { ...{portfolio_entries} },
 
 ***
 
+## transactions
 * transactions {}
 > this slice contains all user transactions for all portfolios
