@@ -13,7 +13,7 @@ session
 
 * portfolios { 
 current_portfolio: {},
-<portfolio_id>: { portfolio_entries: {}, ... } 
+<portfolio_id>: { ...{portfolio_entries} }, ... 
 }
 > this slice contains current transacting portfolio
 > this slice also contains joins object for all user portfolios
