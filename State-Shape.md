@@ -12,7 +12,7 @@ session
 ***
 
 * portfolios { 
-current_portfolio: {},
+current_portfolio: { ...{portfolio_entries} },
 <portfolio_id>: { ...{portfolio_entries} },
 ...
 }
