@@ -11,7 +11,7 @@ session
 
 ***
 
-* portfolios { 
+portfolios { 
 > current_portfolio: {},
 > <portfolio_id>: { portfolio_entries: {}, ... } 
 }
