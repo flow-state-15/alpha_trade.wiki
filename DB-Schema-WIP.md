@@ -1,3 +1,8 @@
+## DB SCHEMA PHASES
+
+***
+
+
 Phase 1 schema:
 (other tables and associations still WIP due to api needs)
 
