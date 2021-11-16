@@ -6,7 +6,7 @@
 
 ### login
 * /login
-> user can login, login as demo user or navigate to signup route.
+> user can login, login as demo user or navigate to signup and home routes.
 
 ***
 
