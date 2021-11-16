@@ -14,3 +14,9 @@ Phase 1 schema:
 ## db schema 2
 
 ![db 2](https://res.cloudinary.com/dan-purcell-2021/image/upload/v1637083079/robinhood_clone/db_schema_2_nd5j2z.png)
+
+***
+
+## db schema 3
+
+![db 3](https://res.cloudinary.com/dan-purcell-2021/image/upload/v1637083464/robinhood_clone/db_schema_3_kerhby.png)
