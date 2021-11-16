@@ -6,6 +6,8 @@
 
 ### User can view transaction history
 
+### User can view interactive market charts
+
 ## Bonuses
 * full options data
 * options strategies
