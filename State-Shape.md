@@ -6,8 +6,8 @@
 
 ***
 
-## user_watchlists
-* user_watchlists { <watchlist_id>: { watchlist_entries: {} } }
+## watchlists
+* watchlists { <watchlist_id>: { watchlist_entries: {} } }
 > this slice contains joins object for all user watchlists
 
 ***
