@@ -1,10 +1,10 @@
-## User can create, read, update and delete symbol Watchlists
+### User can create, read, update and delete symbol Watchlists
 
-## User can can create, read, update and delete Portfolios
+### User can can create, read, update and delete Portfolios
 
-## User can create trades
+### User can create trades
 
-## User can view transaction history
+### User can view transaction history
 
 ## Bonuses
 * full options data
