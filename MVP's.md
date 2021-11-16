@@ -2,7 +2,7 @@
 
 ### User can can create, read, update and delete Portfolios
 
-### User can create trades
+### User can create trades within portfolios
 
 ### User can view transaction history
 
