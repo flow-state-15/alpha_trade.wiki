@@ -1,0 +1,7 @@
+# Portfolios
+### A user can easily and intuitively interact with the Portfolio feature:
+
+* **READ:** On the left side of the app, a "select portfolios" dropdown appears and when a portfolio is selected, the user can view holdings and corresponding data in that portfolio. 
+* **CREATE:** A user can create a portfolio by clicking "create portfolio", which reveals an input box. A user can continue to create a portfolio or choose to cancel, which closes the input box. A user can use names under 21 characters in length. 
+* **UPDATE:** A user can update an existing portfolio name after selecting the portfolio and clicking on "edit". This name must also be less than 21 characters. Portfolios list a user's stock holdings. A user can buy a stock to add it to the portfolio and then sell the stock to either update its quantity or delete it from the portfolio. A user cannot just delete stocks from portfolios without selling them. However, a user is allowed to delete a portfolio entirely even if there are stocks in them. This is by design, and deleted portfolio data is irrecoverable. 
+* **DELETE:** A user can easily delete portfolios by clicking on "delete" next to the edit button, after a portfolio is selected. A modal will appear to confirm deletion. 
